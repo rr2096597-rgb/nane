@@ -8,11 +8,11 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
+    "start": "node --env-file=.env server.js",
+    "dev": "node --env-file=.env --watch server.js",
     "test": "node --test",
     "test:coverage": "node --experimental-test-coverage --test",
     "check": "node --check server.js && node --check src/aqi.js && node --check src/impact.js && node --check src/recommendations.js && node --check src/validation.js && node --check public/js/app.js && node --check public/js/impact.js && node --check public/js/recommendations.js",
-    "smoke": "node test/smoke.js"
+    "smoke": "node --env-file=.env test/smoke.js"
   }
 }
